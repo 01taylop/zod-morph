@@ -28,7 +28,11 @@
     "lib"
   ],
   "sideEffects": false,
+  "scripts": {
+    "release": "changeset publish"
+  },
   "devDependencies": {
+    "@changesets/cli": "3.0.3",
     "knip": "6.45.1"
   },
   "author": "Patrick Taylor <hello@patricktaylor.dev>",
