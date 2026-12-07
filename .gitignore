@@ -1,0 +1,25 @@
+# build
+lib/
+
+# dependencies
+node_modules/
+
+# misc
+.cache/
+.codegraph/
+.idea/
+.vscode/
+.DS_Store
+*.iml
+*.log
+
+# tests
+coverage/
+
+# yarn
+.yarn/*
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/sdks/
+!.yarn/versions/

@@ -1,0 +1,38 @@
+{
+  "name": "zod-morph",
+  "description": "",
+  "version": "0.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/01taylop/zod-morph.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./lib/index.d.ts",
+        "default": "./lib/index.js"
+      },
+      "require": {
+        "types": "./lib/index.d.cts",
+        "default": "./lib/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "lib"
+  ],
+  "sideEffects": false,
+  "devDependencies": {
+    "knip": "6.45.1"
+  },
+  "author": "Patrick Taylor <hello@patricktaylor.dev>",
+  "keywords": [],
+  "license": "MIT",
+  "packageManager": "yarn@4.19.0"
+}
