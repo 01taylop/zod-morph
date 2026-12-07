@@ -29,11 +29,30 @@
   ],
   "sideEffects": false,
   "scripts": {
-    "release": "changeset publish"
+    "build": "rimraf lib && rollup -c",
+    "prepublish": "yarn test --coverage && yarn build && yarn test:integration",
+    "release": "changeset publish",
+    "test": "jest src/",
+    "test:integration": "yarn node --experimental-vm-modules $(yarn bin jest) tests/"
   },
   "devDependencies": {
+    "@arethetypeswrong/cli": "0.18.5",
     "@changesets/cli": "3.0.3",
-    "knip": "6.45.1"
+    "@jest/globals": "30.5.2",
+    "@rollup/plugin-node-resolve": "16.0.3",
+    "@rollup/plugin-terser": "1.0.2",
+    "@rollup/plugin-typescript": "12.3.1",
+    "@types/jest": "30.0.0",
+    "@types/node": "18.19.130",
+    "jest": "30.5.2",
+    "knip": "6.45.1",
+    "rimraf": "6.1.4",
+    "rollup": "4.68.3",
+    "rollup-plugin-dts": "6.5.1",
+    "ts-jest": "29.4.15",
+    "ts-node": "10.9.2",
+    "tslib": "2.9.1",
+    "typescript": "6.0.3"
   },
   "author": "Patrick Taylor <hello@patricktaylor.dev>",
   "keywords": [],
